@@ -1,21 +1,21 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-16T07:23:29.848Z",
+  "geradoEm": "2026-12-16T22:38:13.762Z",
   "execucao": {
     "plataforma": "github-actions",
     "repositorio": "Ev-maers/resolveai-testes",
     "workflow": "pipeline-de-testes",
     "job": "regressao-completa",
-    "runId": "49743212054",
-    "runNumber": 158,
-    "url": "https://github.com/Ev-maers/resolveai-testes/actions/runs/49743212054",
+    "runId": "49922805749",
+    "runNumber": 159,
+    "url": "https://github.com/Ev-maers/resolveai-testes/actions/runs/49922805749",
     "evento": "schedule",
     "branch": "main",
     "commit": "a6f06b8",
     "alvo": "back-end real",
     "baseUrl": "http://localhost:5000",
     "node": "v22.23.5",
-    "dataHora": "2026-12-16T07:23:29.848Z"
+    "dataHora": "2026-12-16T22:38:13.762Z"
   },
   "arquivosLidos": [
     "evidencias/unidade.xml",
@@ -35,7 +35,7 @@
     "reprovados": 64,
     "pulados": 0,
     "taxaDeAprovacao": 8.6,
-    "duracaoMs": 1418
+    "duracaoMs": 1615
   },
   "niveis": {
     "unidade": {
@@ -44,7 +44,7 @@
       "reprovados": 0,
       "pulados": 0,
       "taxaDeAprovacao": 100,
-      "duracaoMs": 5,
+      "duracaoMs": 6,
       "planejados": 6,
       "executado": true,
       "coberturaDoPlano": 100
@@ -55,7 +55,7 @@
       "reprovados": 53,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 341,
+      "duracaoMs": 364,
       "planejados": 53,
       "executado": true,
       "coberturaDoPlano": 100
@@ -66,7 +66,7 @@
       "reprovados": 11,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 295,
+      "duracaoMs": 338,
       "planejados": 11,
       "executado": true,
       "coberturaDoPlano": 100
@@ -695,7 +695,7 @@
       "reprovados": 7,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 42
+      "duracaoMs": 48
     },
     {
       "id": "HU-02",
@@ -706,7 +706,7 @@
       "reprovados": 9,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 46
+      "duracaoMs": 51
     },
     {
       "id": "HU-03",
@@ -717,7 +717,7 @@
       "reprovados": 5,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 37
+      "duracaoMs": 40
     },
     {
       "id": "HU-06",
@@ -728,7 +728,7 @@
       "reprovados": 9,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 43
+      "duracaoMs": 51
     },
     {
       "id": "HU-09",
@@ -739,7 +739,7 @@
       "reprovados": 5,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 38
+      "duracaoMs": 40
     },
     {
       "id": "HU-12",
@@ -761,7 +761,7 @@
       "reprovados": 7,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 40
+      "duracaoMs": 44
     },
     {
       "id": "HU-14",
@@ -772,7 +772,7 @@
       "reprovados": 3,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 32
+      "duracaoMs": 35
     },
     {
       "id": "CT",
@@ -783,7 +783,7 @@
       "reprovados": 7,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 61
+      "duracaoMs": 53
     },
     {
       "id": "E2E",
@@ -794,7 +794,7 @@
       "reprovados": 11,
       "pulados": 0,
       "taxaDeAprovacao": 0,
-      "duracaoMs": 295
+      "duracaoMs": 338
     },
     {
       "id": "TAS",
@@ -805,51 +805,40 @@
       "reprovados": 0,
       "pulados": 0,
       "taxaDeAprovacao": 100,
-      "duracaoMs": 5
+      "duracaoMs": 6
     }
   ],
   "maisLentos": [
     {
       "nome": "CT respostas de sucesso e de erro sao JSON, nunca HTML",
       "nivel": "api",
-      "tempoMs": 46
+      "tempoMs": 38
+    },
+    {
+      "nome": "E2E-02 o gestor rejeita a demanda e a decisao nao pode ser desfeita",
+      "nivel": "e2e",
+      "tempoMs": 35
     },
     {
       "nome": "HU-01 cadastro valido cria uma conta que consegue entrar",
       "nivel": "api",
-      "tempoMs": 29
+      "tempoMs": 33
     },
     {
       "nome": "HU-02 login valido devolve access e refresh token distintos",
       "nivel": "api",
-      "tempoMs": 28
+      "tempoMs": 32
     },
     {
-      "nome": "HU-06 registro valido nasce pendente e guarda os dados enviados",
-      "nivel": "api",
-      "tempoMs": 28
-    },
-    {
-      "nome": "E2E-03 o cidadao se cadastra, entra pela primeira vez e registra o primeiro chamado",
+      "nome": "E2E-04 dois cidadaos usam o sistema e nenhum alcanca o chamado do outro",
       "nivel": "e2e",
-      "tempoMs": 28
+      "tempoMs": 32
     }
   ],
   "tendencia": {
     "historicoDisponivel": true,
     "execucoesConsideradas": 30,
     "serie": [
-      {
-        "dataHora": "2026-11-18T22:01:39.002Z",
-        "runNumber": 129,
-        "url": "https://github.com/Ev-maers/resolveai-testes/actions/runs/44407220176",
-        "evento": "workflow_dispatch",
-        "verde": false,
-        "taxaDeAprovacao": 72.9,
-        "reprovados": 19,
-        "duracaoMs": 31849,
-        "atual": false
-      },
       {
         "dataHora": "2026-11-18T22:28:37.925Z",
         "runNumber": 130,
@@ -1167,6 +1156,17 @@
         "taxaDeAprovacao": 8.6,
         "reprovados": 64,
         "duracaoMs": 1418,
+        "atual": false
+      },
+      {
+        "dataHora": "2026-12-16T22:38:13.762Z",
+        "runNumber": 159,
+        "url": "https://github.com/Ev-maers/resolveai-testes/actions/runs/49922805749",
+        "evento": "schedule",
+        "verde": false,
+        "taxaDeAprovacao": 8.6,
+        "reprovados": 64,
+        "duracaoMs": 1615,
         "atual": true
       }
     ],
@@ -1178,53 +1178,53 @@
     "falhasRecorrentes": [
       {
         "nome": "CT todo erro traz um code legivel por maquina",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "CT metodo nao suportado responde 405 com o header Allow",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "CT a validacao usa o mesmo status em todas as rotas",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "HU-01 e-mail ja cadastrado e recusado com 409",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "HU-03 so o cidadao registra demanda: os demais perfis recebem 403",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "HU-03 o admin promove um cidadao a gestor",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "HU-03 demanda de terceiro e invisivel: leitura e exclusao respondem 404",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "HU-13 transicao recusada com 409: repete o status atual",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "HU-13 transicao recusada com 409: pula uma etapa",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       },
       {
         "nome": "HU-13 transicao recusada com 409: volta a um estado anterior",
-        "vezes": 32,
-        "ultimaVez": "2026-12-16T07:23:29.848Z"
+        "vezes": 33,
+        "ultimaVez": "2026-12-16T22:38:13.762Z"
       }
     ]
   },
@@ -1255,7 +1255,7 @@
       "nivel": "unidade",
       "historia": "TAS",
       "status": "aprovado",
-      "tempoMs": 0
+      "tempoMs": 1
     },
     {
       "nome": "U5 a matriz de autorizacao cobre os perfis, e as pendencias ficam visiveis",
@@ -1276,7 +1276,7 @@
       "nivel": "api",
       "historia": "CT",
       "status": "reprovado",
-      "tempoMs": 46
+      "tempoMs": 38
     },
     {
       "nome": "CT todo erro traz um code legivel por maquina",
@@ -1325,21 +1325,21 @@
       "nivel": "api",
       "historia": "HU-01",
       "status": "reprovado",
-      "tempoMs": 29
+      "tempoMs": 33
     },
     {
       "nome": "HU-01 e-mail ja cadastrado e recusado com 409",
       "nivel": "api",
       "historia": "HU-01",
       "status": "reprovado",
-      "tempoMs": 2
+      "tempoMs": 3
     },
     {
       "nome": "HU-01 o cadastro nao deixa o usuario escolher o proprio perfil",
       "nivel": "api",
       "historia": "HU-01",
       "status": "reprovado",
-      "tempoMs": 2
+      "tempoMs": 3
     },
     {
       "nome": "HU-01 cadastro recusado: senha abaixo do minimo",
@@ -1374,14 +1374,14 @@
       "nivel": "api",
       "historia": "HU-02",
       "status": "reprovado",
-      "tempoMs": 28
+      "tempoMs": 32
     },
     {
       "nome": "HU-02 login invalido responde 401 sem revelar se a conta existe",
       "nivel": "api",
       "historia": "HU-02",
       "status": "reprovado",
-      "tempoMs": 2
+      "tempoMs": 3
     },
     {
       "nome": "HU-02 login sem os campos obrigatorios e recusado apontando o campo",
@@ -1437,21 +1437,21 @@
       "nivel": "api",
       "historia": "HU-03",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 30
     },
     {
       "nome": "HU-03 cidadao nao altera o status, nem da propria demanda",
       "nivel": "api",
       "historia": "HU-03",
       "status": "reprovado",
-      "tempoMs": 4
+      "tempoMs": 3
     },
     {
       "nome": "HU-03 cidadao nao se promove: pedido recusado e perfil inalterado",
       "nivel": "api",
       "historia": "HU-03",
       "status": "reprovado",
-      "tempoMs": 2
+      "tempoMs": 3
     },
     {
       "nome": "HU-03 o admin promove um cidadao a gestor",
@@ -1472,14 +1472,14 @@
       "nivel": "api",
       "historia": "HU-06",
       "status": "reprovado",
-      "tempoMs": 28
+      "tempoMs": 30
     },
     {
       "nome": "HU-06 o servidor ignora os campos que so ele controla",
       "nivel": "api",
       "historia": "HU-06",
       "status": "reprovado",
-      "tempoMs": 3
+      "tempoMs": 4
     },
     {
       "nome": "HU-06 registro recusado: titulo abaixo do minimo",
@@ -1500,42 +1500,42 @@
       "nivel": "api",
       "historia": "HU-06",
       "status": "reprovado",
-      "tempoMs": 2
+      "tempoMs": 3
     },
     {
       "nome": "HU-06 registro recusado: descricao fora dos limites",
       "nivel": "api",
       "historia": "HU-06",
       "status": "reprovado",
-      "tempoMs": 1
+      "tempoMs": 2
     },
     {
       "nome": "HU-06 registro recusado: localizacao abaixo do minimo",
       "nivel": "api",
       "historia": "HU-06",
       "status": "reprovado",
-      "tempoMs": 1
+      "tempoMs": 2
     },
     {
       "nome": "HU-06 registro recusado: campos obrigatorios ausentes",
       "nivel": "api",
       "historia": "HU-06",
       "status": "reprovado",
-      "tempoMs": 1
+      "tempoMs": 2
     },
     {
       "nome": "HU-06 valores exatamente no limite sao aceitos",
       "nivel": "api",
       "historia": "HU-06",
       "status": "reprovado",
-      "tempoMs": 3
+      "tempoMs": 4
     },
     {
       "nome": "HU-09 cidadao lista apenas as proprias demandas",
       "nivel": "api",
       "historia": "HU-09",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 30
     },
     {
       "nome": "HU-09 gestor enxerga demandas de qualquer cidadao",
@@ -1570,21 +1570,21 @@
       "nivel": "api",
       "historia": "HU-09",
       "status": "reprovado",
-      "tempoMs": 4
+      "tempoMs": 3
     },
     {
       "nome": "HU-13 as transicoes permitidas pelo contrato sao aplicadas",
       "nivel": "api",
       "historia": "HU-13",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 30
     },
     {
       "nome": "HU-13 transicao recusada com 409: repete o status atual",
       "nivel": "api",
       "historia": "HU-13",
       "status": "reprovado",
-      "tempoMs": 2
+      "tempoMs": 3
     },
     {
       "nome": "HU-13 transicao recusada com 409: pula uma etapa",
@@ -1626,7 +1626,7 @@
       "nivel": "api",
       "historia": "HU-14",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 30
     },
     {
       "nome": "HU-14 cidadao nao exclui a propria demanda depois de ela sair de pendente",
@@ -1647,77 +1647,77 @@
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 30
     },
     {
       "nome": "E2E-02 o gestor rejeita a demanda e a decisao nao pode ser desfeita",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 26
+      "tempoMs": 35
     },
     {
       "nome": "E2E-03 o cidadao se cadastra, entra pela primeira vez e registra o primeiro chamado",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 28
+      "tempoMs": 30
     },
     {
       "nome": "E2E-04 dois cidadaos usam o sistema e nenhum alcanca o chamado do outro",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 32
     },
     {
       "nome": "E2E-05 o cidadao desiste de um chamado pendente e o outro continua de pe",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 29
     },
     {
       "nome": "E2E-07 a sessao atravessa a renovacao e termina de verdade no logout",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 26
+      "tempoMs": 32
     },
     {
       "nome": "E2E-08 o gestor filtra a fila, assume o chamado e ele muda de recorte",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 30
     },
     {
       "nome": "E2E-09 o admin promove o servidor novo a gestor e a permissao muda de verdade",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 31
     },
     {
       "nome": "E2E-10 o atalho para resolvido e recusado, o caminho valido conclui e nao ha volta",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 30
     },
     {
       "nome": "E2E-11 o servidor ignora os campos que so ele controla e o registro fica auditavel",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 27
+      "tempoMs": 29
     },
     {
       "nome": "E2E-12 a API recusa todos os erros do usuario sem quebrar, e a jornada conclui",
       "nivel": "e2e",
       "historia": "E2E",
       "status": "reprovado",
-      "tempoMs": 26
+      "tempoMs": 30
     }
   ]
 }
